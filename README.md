@@ -72,7 +72,7 @@ I combine strong technical skills with excellent communication and collaboration
 
 ## 🌐 Let's Connect
 
-- 🌍 **Portfolio**: [[Octave.vercel.app]() ](https://octave-by.vercel.app/) 
+- 🌍 **Portfolio**:([https://octave-by.vercel.app/) ](https://octave-by.vercel.app/)
 - 📧 **Email**: [boctave389@gmail.com](mailto:boctave389@gmail.com)  
 - 📱 **Phone**: +250 791 274 497  
 - 💼 **LinkedIn**: [Octave Byiringiro](https://www.linkedin.com/in/byiringiro-octave-b9740a278/)  
